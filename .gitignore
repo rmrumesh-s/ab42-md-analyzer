@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
+
+# MD Trajectories & Analysis Outputs (avoid pushing large files)
+*.dcd
+*.xtc
+*.trr
+*.psf
+*.pdb
+md_analysis_out/
